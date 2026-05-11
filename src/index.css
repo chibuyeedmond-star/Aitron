@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --color-aitron-charcoal: #121212;
+  --color-aitron-orange: #FF6B00;
+  --color-aitron-yellow: #FFB800;
+  --color-aitron-blue: #007FFF;
+  --color-aitron-green: #00FF41;
+  --color-aitron-red: #E11D48;
+  --color-aitron-cyan: #22D3EE;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-aitron-charcoal);
+    color: #ffffff;
+    font-family: var(--font-inter);
+    overflow-x: hidden;
+  }
+}
+
+.cyber-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.clip-editorial {
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 0 100%);
+}
+
+.text-stroke-white {
+  -webkit-text-stroke: 1px white;
+}
+
+.writing-v-rl {
+  writing-mode: vertical-rl;
+}
